@@ -11,7 +11,7 @@ services:
       - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
       - ./rules/alert.yml:/etc/prometheus/rules/alert.yml:ro
     ports:
-      - '127.0.0.1:9090:9090'
+      - '127.0.0.1:9091:9090'
     networks: [monitoring]
     restart: unless-stopped
     depends_on: [app]
@@ -25,7 +25,7 @@ services:
       - ./grafana/provisioning:/etc/grafana/provisioning:ro
       - ./grafana/dashboards:/var/lib/grafana/dashboards:ro
     ports:
-      - '127.0.0.1:3000:3000'
+      - '127.0.0.1:3001:3000'
     networks: [monitoring]
     restart: unless-stopped
     depends_on: [prometheus]
