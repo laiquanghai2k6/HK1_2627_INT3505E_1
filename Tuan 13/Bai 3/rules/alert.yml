@@ -1,0 +1,10 @@
+groups:
+  - name: flask-api-red
+    rules:
+      - alert: ApiHighErrorRate
+        expr: (sum(rate(flask_http_request_duration_seconds_count{job="flask-api",method="POST",status=~"5.."}[1m])) / clamp_min(sum(rate(flask_http_request_duration_seconds_count{job="flask-api",method="POST"}[1m])), 0.001)) > 0.05 and sum(increase(flask_http_request_duration_seconds_count{job="flask-api",method="POST"}[1m])) >= 20
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'Flask API 5xx rate above 5% with at least 20 requests per minute'

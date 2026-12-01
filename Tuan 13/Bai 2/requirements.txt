@@ -1,0 +1,5 @@
+Flask>=3.1,<4
+flask-talisman>=1.1,<2
+Flask-Limiter[redis]>=3.10,<5
+PyJWT>=2.10,<3
+pytest>=8,<10
