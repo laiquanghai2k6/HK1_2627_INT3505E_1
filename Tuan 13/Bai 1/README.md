@@ -23,10 +23,10 @@ docker run --rm -p 8001:8000 soa-b10:local
 curl.exe -i http://127.0.0.1:8000/healthz
 ```
 
-![Khởi động docker](image/1.png)
-![Test url](image/2.png)
+![Khởi động docker](../image/1.png)
+![Test url](../image/2.png)
 
 
 ## Kiểm tra CI/CD trên GitHub
 
-![Lỗi do chưa có vps](image/3.png)
+![Lỗi do chưa có vps](../image/3.png)
