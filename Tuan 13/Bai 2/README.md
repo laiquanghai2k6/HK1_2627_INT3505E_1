@@ -34,8 +34,8 @@ curl.exe -i http://127.0.0.1:5000/items/1 -H "Authorization: Bearer $env:TOKEN"
 '{"name":"new book"}' | curl.exe -i -X PATCH http://127.0.0.1:5000/items/1 -H "Authorization: Bearer $env:TOKEN" -H 'Content-Type: application/json' --data-binary '@-'
 curl.exe -i -X DELETE http://127.0.0.1:5000/items/1 -H "Authorization: Bearer $env:TOKEN"
 ```
-![token không hợp lệ](image/4.png)
-![token hợp lệ](image/5.png)
+![token không hợp lệ](../image/4.png)
+![token hợp lệ](../image/5.png)
 
 
 ```powershell
